@@ -1,0 +1,21 @@
+# ── Core orchestration ──────────────────────────────────────────────────────
+langgraph==0.2.45
+langchain==0.3.10
+langchain-core==0.3.22
+langchain-community==0.3.10
+
+# ── LLM / Embedding runtime ─────────────────────────────────────────────────
+ollama==0.4.4
+requests==2.32.3
+
+# ── Vector DB ───────────────────────────────────────────────────────────────
+qdrant-client==1.12.1
+
+# ── Relational DB ───────────────────────────────────────────────────────────
+# sqlite3 is in the Python standard library — no extra package needed.
+
+# ── Utilities ───────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+pydantic==2.10.4
+typing_extensions==4.12.2
+tabulate==0.9.0

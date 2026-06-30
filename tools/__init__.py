@@ -1,0 +1,1 @@
+"""Tools layer: thin, swappable wrappers around external systems."""

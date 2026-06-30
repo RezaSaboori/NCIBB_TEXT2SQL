@@ -1,0 +1,1 @@
+"""Agent layer: each agent is a LangGraph node with a focused prompt + I/O contract."""
